@@ -1,0 +1,8 @@
+{
+  "name": "ZenParticles - AI Gesture Control",
+  "description": "Interactive 3D particle system controlled by hand gestures using Gemini Live Vision.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
